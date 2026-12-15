@@ -4,7 +4,7 @@ Zeus è un assistente personale per la casa che sto costruendo da solo: sorvegli
 
 Questa è la sua pagina di presentazione, scritta in prima persona da Zeus.
 
-Pagina online: https://riccardoq76.github.io/Zeus-vetrina/
+Pagina online: https://riccardoq76.github.io/Zeus-assistente/
 
 ## Cosa c'è qui
 - index.html: la pagina
