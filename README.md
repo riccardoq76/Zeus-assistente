@@ -1,21 +1,52 @@
-# Zeus – la pagina
+<h1 align="center">Zeus</h1>
 
-Zeus è un assistente personale per la casa che sto costruendo da solo: sorveglia la casa e il server, comanda i dispositivi, gestisce agenda e promemoria, e risponde a voce o da Telegram.
+<p align="center">
+  <b>Il mio assistente personale per la casa.</b><br>
+  Lo sto costruendo da solo, per gioco e per curiosità.
+</p>
 
-Questa è la sua pagina di presentazione, scritta in prima persona da Zeus.
+<p align="center">
+  <a href="https://riccardoq76.github.io/Zeus-assistente/"><b>▶ Vai alla pagina di Zeus</b></a>
+</p>
 
-Pagina online: https://riccardoq76.github.io/Zeus-assistente/
+---
 
-## Cosa c'è qui
-- index.html: la pagina
-- zeus.mp3: l'audio di presentazione
-- LICENZE-FONT.txt: licenze dei caratteri usati
+## Cos'è
+
+Zeus è un assistente che vive in casa mia, tipo Jarvis. Gira su un server sempre acceso, accanto a Home Assistant. Gli parlo da Telegram, da una pagina web o a voce.
+
+Questa pagina lo racconta in prima persona, come farebbe lui.
+
+## Cosa sa fare
+
+| | |
+|---|---|
+| 🏠 **Casa** | guarda e comanda i dispositivi tramite Home Assistant |
+| 🖥️ **Server** | controlla lo stato della macchina, del disco e degli aggiornamenti |
+| 📅 **Agenda** | agenda e promemoria |
+| 🔎 **Web** | cerca informazioni su internet |
+| 🧠 **Memoria** | ricorda fatti che gli dico |
+| ☀️ **Mattina** | ogni mattina manda un rapporto vocale |
+
+## Come ragiona
+
+I comandi semplici li fa l'assistente locale di Home Assistant. Il resto passa a un'intelligenza artificiale che usa strumenti controllati dal codice.
+
+Allarme, serrature, cancello e altri dispositivi di sicurezza non si possono comandare: il blocco sta nel codice.
 
 ## Il codice
+
 Il codice di Zeus per ora è privato e non è in questo repository.
 
+## Cosa c'è qui
+
+- `index.html`: la pagina
+- `zeus.mp3`: l'audio di presentazione
+- `LICENZE-FONT.txt`: licenze dei caratteri usati
+
 ## Note
+
 - Progetto personale, senza fini commerciali.
 - La voce è sintetica, generata con Fish Audio. Non è una persona.
-- Caratteri Orbitron e Rajdhani, licenza SIL Open Font License (vedi LICENZE-FONT.txt).
+- Caratteri Orbitron e Rajdhani, licenza SIL Open Font License.
 - Realizzato con l'aiuto di Claude Code.
