@@ -1,4 +1,6 @@
-<h1 align="center">Zeus</h1>
+<p align="center">
+  <img src="anteprima.png" alt="Zeus, il nucleo attivo" width="100%">
+</p>
 
 <p align="center">
   <b>Il mio assistente personale per la casa.</b><br>
@@ -6,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://riccardoq76.github.io/Zeus-assistente/"><b>▶ Vai alla pagina di Zeus</b></a>
+  <a href="https://riccardoq76.github.io/Zeus-assistente/"><img src="https://img.shields.io/badge/Vai%20alla%20pagina-%E2%96%B6-f5c542?style=for-the-badge&labelColor=05050d" alt="Vai alla pagina"></a>
+  <img src="https://img.shields.io/badge/smart%20home-progetto%20personale-a78bfa?style=for-the-badge&labelColor=05050d" alt="Smart home, progetto personale">
 </p>
 
 ---
